@@ -1,0 +1,6 @@
+{
+  "name": "EduPath AI - Academic & Career Guidance",
+  "description": "AI-powered personalized academic guidance, study plan generation, career pathways, and multi-subject AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
